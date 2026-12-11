@@ -26,6 +26,7 @@
 }
 
 html {
+    color-scheme: only dark;
     scroll-behavior: smooth;
     /*scroll-snap-type: y proximity;*/
 }
